@@ -1,0 +1,115 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Café Porto Farrô | Cafeteria na Av. Venâncio Aires, Porto Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--c:#23262a;--c2:#2f3338;--l:#e8602a;--o:#f4ede1;--t:#23262a;--m:#5d5a54}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Instrument Sans',sans-serif;background:var(--o);color:var(--t);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Syne,sans-serif;line-height:1.05;font-weight:800}
+.w{width:min(1120px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+.dk{background:var(--c);color:var(--o)}
+.rot{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--l);margin-bottom:14px}
+.m .rot{color:#a8420f}.dk .rot{color:#ff9a66}
+h2{font-size:clamp(34px,6vw,56px);margin-bottom:26px}
+.bt{display:inline-block;background:var(--l);color:#1b1108;font-weight:600;padding:16px 26px;border-radius:4px;text-decoration:none;border:2px solid var(--l)}
+.bt.v{background:none;color:var(--o);border-color:var(--o)}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+.top{padding:0}
+.top .pic{aspect-ratio:4/5;max-height:70vh}
+.top .tx{padding:44px 20px 56px}
+.top h1{font-size:clamp(44px,11vw,92px);margin-bottom:20px}
+.top p{max-width:34ch;margin-bottom:28px;font-size:19px}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+.nota{padding:30px 0;background:var(--l);color:#1b1108}
+.nota .w{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.nota b{font-family:Syne;font-size:60px;line-height:1}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.it .pic{aspect-ratio:4/5;margin-bottom:16px}
+.it h3{font-size:28px;margin-bottom:8px}.it p{color:var(--m);margin-bottom:14px}
+.it a{color:#a8420f;font-weight:600}
+.frase{padding:90px 0}
+.frase p{font-family:Syne;font-weight:800;font-size:clamp(30px,6vw,54px);line-height:1.12;max-width:20ch}
+.loja .pic{aspect-ratio:3/4;margin-bottom:26px}
+.loja p{margin-bottom:16px;max-width:46ch}
+.usos{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.usos div{padding:26px 0;border-top:1px solid rgba(244,237,225,.25)}
+.usos h3{font-size:26px;margin-bottom:6px;color:#ff9a66}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .pic{aspect-ratio:3/4}
+.gal .pic:nth-child(3n){grid-column:1/-1;aspect-ratio:4/3}
+.dep blockquote{font-family:Syne;font-weight:600;font-size:clamp(22px,4vw,32px);line-height:1.3}
+.dep cite{display:block;margin-top:18px;font-style:normal;color:#cfc7b8}
+form{background:var(--c);color:var(--o);padding:28px;border-radius:6px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-family:Syne;font-weight:800;font-size:26px;margin-bottom:12px}
+label{display:block;padding:13px 14px;border:1.5px solid rgba(244,237,225,.35);border-radius:4px;margin-bottom:8px;cursor:pointer}
+label:has(input[type=checkbox]:checked){background:var(--l);border-color:var(--l);color:#1b1108}
+label:has(:focus-visible){outline:3px solid #fff}
+input[type=text]{width:100%;padding:13px;border-radius:4px;border:0;font:inherit;margin:8px 0 16px}
+[data-msg]{margin-bottom:18px;color:#d9d1c2;font-size:15px}
+details{border-top:1px solid #c9bfae;padding:18px 0}details:last-of-type{border-bottom:1px solid #c9bfae}
+summary{font-weight:600;cursor:pointer;font-size:18px}details p{margin-top:10px;color:var(--m)}
+.hor li{list-style:none;display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(244,237,225,.25)}
+footer{background:var(--c);color:#bdb6a8;padding:30px 0 110px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9}
+.fixo.on{transform:none}
+@media(min-width:820px){
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;align-items:center}
+.top .pic{aspect-ratio:auto;max-height:none;height:100%;order:2}
+.top .tx{padding:60px max(40px,4vw) 60px max(40px,calc((100vw - 1120px)/2))}
+.vit{grid-template-columns:repeat(2,minmax(0,1fr))}
+.loja .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}.loja .pic{margin:0}
+.usos{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.usos div{padding-right:10px}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .pic:nth-child(3n){grid-column:auto;aspect-ratio:3/4}
+.fixo{display:none}}
+</style></head><body>
+<header class="top dk">
+<div class="pic" data-entra="foto"><img src="img/cafe-coracao.jpg" alt="Café com desenho de coração na espuma, servido em xícara laranja" width="1200" height="1500"></div>
+<div class="tx"><p class="rot" data-abre="0">Cafeteria na Farroupilha, Porto Alegre</p>
+<h1 data-abre="1">Café Porto Farrô</h1>
+<p data-abre="2">Café na xícara laranja, panquecas e uma pausa boa no meio do dia. Peça pelo WhatsApp.</p>
+<div class="bts" data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5551991233628?text=Oi!%20Vim%20pelo%20site%20do%20Caf%C3%A9%20Porto%20Farr%C3%B4%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt v" href="#cardapio">Ver o que tem</a></div></div>
+</header>
+<div class="nota"><div class="w"><b>4,7</b><span>nota no Google, com 754 avaliações de quem já passou por aqui.</span></div></div>
+<section id="cardapio" class="m"><div class="w"><p class="rot">O que pedir</p><h2>Para começar a conversa</h2>
+<div class="vit">
+<article class="it"><div class="pic" data-entra="foto"><img src="img/copo.jpg" alt="Café com coração na espuma" loading="lazy" width="900" height="600"></div><h3>Café com coração na espuma</h3><p>Para a pausa da tarde ou o encontro marcado com calma.</p><a data-btn href="https://wa.me/5551991233628?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20cora%C3%A7%C3%A3o%20na%20espuma." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it"><div class="pic" data-entra="foto"><img src="img/cafe-espuma.jpg" alt="Café com desenho na espuma" loading="lazy" width="1200" height="800" style="object-position:50% 50%"></div><h3>Café com desenho na espuma</h3><p>Cada xícara chega com um desenho diferente na espuma.</p><a data-btn href="https://wa.me/5551991233628?text=Oi!%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20desenho%20na%20espuma." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it"><div class="pic" data-entra="foto"><img src="img/panquecas.jpg" alt="Panquecas com calda" loading="lazy" width="1020" height="830"></div><h3>Panquecas</h3><p>Para dividir na mesa ou comer sozinho sem culpa.</p><a data-btn href="https://wa.me/5551991233628?text=Oi!%20Vim%20pelo%20site%20e%20quero%20panquecas." target="_blank" rel="noopener">Pedir este</a></article>
+<article class="it"><div class="pic" data-entra="foto"><img src="img/graos.jpg" alt="Café em grão" loading="lazy" width="960" height="1200"></div><h3>Café em grão</h3><p>Para levar o café da casa para casa. Pergunte pelas opções.</p><a data-btn href="https://wa.me/5551991233628?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20caf%C3%A9%20em%20gr%C3%A3o." target="_blank" rel="noopener">Perguntar</a></article>
+</div></div></section>
+<section class="frase dk"><div class="w"><p data-palavras>Onde o café é feito com calma e a mesa fica boa para conversar ou trabalhar.</p></div></section>
+<section class="loja m"><div class="w"><div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Café Porto Farrô por dentro" loading="lazy" width="900" height="1200"></div>
+<div><p class="rot">A casa</p><h2>Passa aqui</h2><p>Av. Venâncio Aires, 1031, Farroupilha, Porto Alegre. Funciona todos os dias, das 9h às 18h30.</p><p>Quem já foi conta que dá para ir com calma: tem gente trabalhando nas mesas no meio da tarde e o pedido sai rápido.</p><a data-btn class="bt" href="https://maps.google.com/?cid=1285584891163811529" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<section class="dk"><div class="w"><p class="rot">Quando vir</p><h2>Boa hora para ir</h2><div class="usos">
+<div><h3>Café da manhã</h3><p>A casa abre às 9h, todos os dias.</p></div>
+<div><h3>Tarde de trabalho</h3><p>Leve o notebook e peça outro café.</p></div>
+<div><h3>Encontro com amigos</h3><p>Panquecas e café para dividir a mesa.</p></div></div></div></section>
+<section class="m"><div class="w"><p class="rot">Por dentro e por fora</p><h2>Dá para reconhecer de longe</h2>
+<div class="gal"><div class="pic" data-entra="foto"><img src="img/g1.jpg" alt="Café no balcão" loading="lazy" width="1200" height="800"></div><div class="pic"><img src="img/g2.jpg" alt="Café na mesa" loading="lazy" width="1200" height="800"></div><div class="pic"><img src="img/g3.jpg" alt="Panquecas" loading="lazy" width="700" height="500"></div><div class="pic"><img src="img/g4.jpg" alt="Balcão da casa" loading="lazy" width="900" height="700"></div><div class="pic"><img src="img/g5.jpg" alt="Salão" loading="lazy" width="900" height="900"></div><div class="pic"><img src="img/g6.jpg" alt="Fachada colorida" loading="lazy" width="900" height="900"></div></div></div></section>
+<section class="dk dep"><div class="w"><p class="rot">Quem deu 5 estrelas</p>
+<blockquote>Meu Odin, que lugar impecável, que atendimento impecável, e que café e comida esplêndido. Se tornou uma das minhas cafeterias preferidas entre todas as mais famosas que conheci entre RS e SP.<br><br>Além de um posicionamento social muito consciente. Um exemplo em todos os tópicos.<br><br>Muito obrigado pela experiência.</blockquote><cite>Maurício S., no Google</cite></div></section>
+<section class="m"><div class="w"><p class="rot">Seu pedido</p><h2>Monte o pedido</h2>
+<form data-pedido="5551991233628" data-oi="Oi, Café Porto Farrô! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="café com coração na espuma" checked>Café com coração na espuma</label>
+<label><input type="checkbox" value="café com desenho na espuma">Café com desenho na espuma</label>
+<label><input type="checkbox" value="panquecas">Panquecas</label>
+<label><input type="checkbox" value="café em grão">Café em grão</label></fieldset>
+<label for="det" style="border:0;padding:0">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Café Porto Farrô! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5551991233628" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="m" style="padding-top:0"><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha acima o que quer e toque em enviar: a mensagem já sai pronta no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores a gente passa na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>Todos os dias, das 9h às 18h30.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Venâncio Aires, 1031, Farroupilha, Porto Alegre.</p></details></div></section>
+<section class="dk"><div class="w"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+<ul class="hor"><li><span>Segunda a domingo</span><span>9h às 18h30</span></li></ul><p style="margin:22px 0">Av. Venâncio Aires, 1031, Farroupilha, Porto Alegre - RS</p><a data-btn class="bt" href="https://wa.me/5551991233628" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer><div class="w">Café Porto Farrô · @cafeportofarro</div></footer>
+<a data-btn class="bt fixo" id="fx" href="https://wa.me/5551991233628" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
